@@ -1,0 +1,22 @@
+# Kaleidoscope 测试程序: 斐波那契数列
+# 运行: echo '... code ...' | ./Kaleidoscope
+
+# 外部数学函数声明
+extern sin(x);
+extern cos(x);
+extern atan(x);
+
+# 定义函数: 计算 x 的平方
+def square(x) x * x;
+
+# 定义函数: 计算斐波那契数列
+# fib(n) = 1 当 n < 3
+# fib(n) = fib(n-1) + fib(n-2) 当 n >= 3
+def fib(n)
+  if n < 3 then
+    1
+  else
+    fib(n-1) + fib(n-2);
+
+# 测试计算
+fib(10);
